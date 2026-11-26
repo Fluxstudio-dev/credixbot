@@ -9,7 +9,7 @@ import {
 import fs from "fs-extra";
 
 /* ===== CONFIG ===== */
-const TOKEN = process.env.TOKEN ?? "MTQ0OTE0NTIzODYwOTQ2NTQ0OA.GhH2Nz.ZuT77-5X4r6sh9q05TtRa-0F_OPOt3-9yyxOMA";
+const TOKEN = process.env.TOKEN;
 const CLIENT_ID = "1449145238609465448";
 const LOG_CHANNEL_ID = "1449229968524709990";
 const WELCOME_CHANNEL_ID = "1449223975585714186";
